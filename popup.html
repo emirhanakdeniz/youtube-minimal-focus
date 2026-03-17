@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Minimal Focus</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="panel__header">
+        <p class="eyebrow">YOUTUBE TOOLKIT</p>
+        <h1>YouTube Minimal Focus</h1>
+        <p class="subtitle">Clean up distractions with lightweight toggles.</p>
+      </header>
+
+      <section class="group">
+        <h2>Main Controls</h2>
+        <label class="toggle">
+          <span>Hide Shorts</span>
+          <input type="checkbox" id="hideShorts" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="toggle">
+          <span>Hide Right-Side Recommendations</span>
+          <input type="checkbox" id="hideRecommendations" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="toggle">
+          <span>Minimal Mode</span>
+          <input type="checkbox" id="minimalMode" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <section class="group">
+        <h2>Fine Tuning</h2>
+        <label class="toggle">
+          <span>Hide Comments</span>
+          <input type="checkbox" id="hideComments" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="toggle">
+          <span>Hide Topic Chips</span>
+          <input type="checkbox" id="hideTopicChips" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="toggle">
+          <span>Hide Live Chat</span>
+          <input type="checkbox" id="hideLiveChat" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <footer class="panel__footer" id="status" aria-live="polite">Ready</footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
